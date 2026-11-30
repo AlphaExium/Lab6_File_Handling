@@ -1,0 +1,30 @@
+Cybersecurity Incident Report: 2015
+Student: Bargayo
+
+Total records in dataset: 3000
+Invalid rows skipped: 0
+Incidents in target year: 277
+
+Count per attack type:
+  DDoS: 50
+  Malware: 51
+  Man-in-the-Middle: 41
+  Phishing: 46
+  Ransomware: 47
+  SQL Injection: 42
+
+Total financial loss (USD millions): 14510.21
+Average financial loss (USD millions): 52.38
+
+Five costliest incidents:
+  1. 2015 | Ransomware | 99.83
+  2. 2015 | Malware | 99.41
+  3. 2015 | Phishing | 99.2
+  4. 2015 | SQL Injection | 98.78
+  5. 2015 | Man-in-the-Middle | 98.58
+
+Output files:
+  Filtered CSV: C:\Users\Lenovo\Desktop\ComProg Activities\Lab6_File_Handling_Bargayo\Lab6_File_Handling_Additional_Exercises\appendix_outputs\filtered_incidents.csv (23409 bytes)
+  Costliest JSON: C:\Users\Lenovo\Desktop\ComProg Activities\Lab6_File_Handling_Bargayo\Lab6_File_Handling_Additional_Exercises\appendix_outputs\costliest_incidents.json (2353 bytes)
+  Summary JSON: C:\Users\Lenovo\Desktop\ComProg Activities\Lab6_File_Handling_Bargayo\Lab6_File_Handling_Additional_Exercises\appendix_outputs\summary.json (1380 bytes)
+  Backup JSON: C:\Users\Lenovo\Desktop\ComProg Activities\Lab6_File_Handling_Bargayo\Lab6_File_Handling_Additional_Exercises\appendix_outputs\costliest_incidents_backup.json (2353 bytes)

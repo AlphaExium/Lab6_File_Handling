@@ -1,0 +1,36 @@
+{
+    "student": "Bargayo",
+    "records_processed": 1018,
+    "invalid_rows": 0,
+    "target_status_class": "3xx",
+    "records_in_target_class": 164,
+    "status_counts": {
+        "200": 841,
+        "206": 8,
+        "302": 143,
+        "304": 21,
+        "404": 5
+    },
+    "top_urls": [
+        {
+            "url": "GET / HTTP/1.1",
+            "count": 45
+        },
+        {
+            "url": "POST /process.php HTTP/1.1",
+            "count": 35
+        },
+        {
+            "url": "GET /contestproblem.php?name=RUET%20OJ%20Server%20Testing%20Contest HTTP/1.1",
+            "count": 34
+        },
+        {
+            "url": "GET /home.php HTTP/1.1",
+            "count": 9
+        },
+        {
+            "url": "GET /logout.php HTTP/1.1",
+            "count": 7
+        }
+    ]
+}
