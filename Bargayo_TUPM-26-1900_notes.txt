@@ -1,0 +1,5 @@
+Student: Bargayo
+Student ID: TUPM-26-1900
+Seed digit: 0
+ID sum: 18
+Verification value: 126

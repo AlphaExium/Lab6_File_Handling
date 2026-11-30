@@ -1,0 +1,12 @@
+PYTHON FILE-HANDLING PROCESSING REPORT
+---------------------------------------
+Last Name: Bargayo
+Student ID: TUPM-26-1900
+Seed Digit: 0
+ID Sum: 18
+Verification Value: 126
+Dataset Sample Size: 68
+Valid Records: 68
+Average Global Active Power: 4.062
+JSON File: Bargayo_TUPM-26-1900_record.json
+Backup File: Bargayo_TUPM-26-1900_record.csv
